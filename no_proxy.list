@@ -45,5 +45,4 @@ DOMAIN-SUFFIX,douyu.com
 DOMAIN-SUFFIX,huya.com
 DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,miwifi.com
-# 公网直连 ip
-IP-CIDR,39.155.179.14/32,no-resolve
+
